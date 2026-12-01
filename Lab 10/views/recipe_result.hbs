@@ -1,0 +1,25 @@
+<h2>Recipe Results</h2>
+
+<p>You entered "{{ingredients}}"</p>
+<p>Here's a healthy recipe using your ingredients.</p>
+
+<h2>{{recipe.recipeName}}</h2>
+
+<h3>Description</h3>
+<p>{{recipe.description}}</p>
+
+<h3>Ingredients</h3>
+<ul>
+  {{#each recipe.ingredients}}
+    <li>{{this}}</li>
+  {{/each}}
+</ul>
+
+<h3>Instructions</h3>
+<ul>
+  {{#each recipe.instructions}}
+    <li>{{this}}</li>
+  {{/each}}
+</ul>
+
+<p><a href="/">Make another recipe</a></p>
