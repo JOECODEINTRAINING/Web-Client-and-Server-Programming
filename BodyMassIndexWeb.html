@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BMI Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f1ea;
+      text-align: center;
+      margin: 40px;
+    }
+    form {
+      display: inline-block;
+      background: white;
+      border: 2px solid #2c3e50;
+      border-radius: 8px;
+      padding: 20px;
+    }
+    label, input {
+      display: block;
+      margin: 8px auto;
+    }
+    button {
+      margin-top: 10px;
+      padding: 6px 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>BMI Calculator</h1>
+
+  <form action="/bmi" method="GET">
+    <label for="height">Height (meters)</label>
+    <input type="number" id="height"

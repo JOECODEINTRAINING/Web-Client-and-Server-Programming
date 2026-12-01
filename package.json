@@ -1,0 +1,29 @@
+{
+
+  "name": "bmi_lab",
+
+  "version": "1.0.0",
+
+  "description": "Web Class Lab 9 Body Mass Index Calculator",
+
+  "main": "server.js",
+
+  "scripts": {
+
+    "test": "echo \"Error: no test specified\" && exit 1"
+
+  },
+
+  "author": "You",
+
+  "license": "ISC",
+
+  "dependencies": {
+
+    "express": "^5.3.0",
+
+    "hbs": "^4.3.1"
+
+  }
+
+}
